@@ -1,0 +1,36 @@
+# --- Datos clínicos y sensibles: NUNCA al repositorio ---
+datos/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.cabk
+*.key
+claves/
+configuracion.json
+config.json
+eliminados.json
+copias_seguridad/
+exportaciones/
+archivos/
+temporales/
+uploads/
+logs/
+*.log
+.env
+.env.*
+secrets.toml
+.streamlit/secrets.toml
+# Documentos que no sean plantillas vacías
+*.pdf
+*.docx
+*.xlsx
+*.csv
+!plantillas_usuario/*.txt
+# --- Python ---
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/

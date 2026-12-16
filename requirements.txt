@@ -1,0 +1,14 @@
+# Clinical Assistant – dependencias (Python 3.11 a 3.13)
+streamlit>=1.40,<2
+SQLAlchemy>=2.0,<3
+pydantic>=2.7,<3
+pandas>=2.2
+openpyxl>=3.1
+plotly>=5.20
+PyMuPDF>=1.24
+python-docx>=1.1
+reportlab>=4.0
+cryptography>=42
+pytest>=8
+# Opcional y DESACTIVADO por defecto (solo casos de prueba autorizados):
+# anthropic>=0.70
